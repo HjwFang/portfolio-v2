@@ -40,6 +40,9 @@ export const PROJECT_UNICOOK_LOGO_SRC = "/images/projects/unicook-logo.png" as c
 /** atrx.ca project card (logo on white). */
 export const PROJECT_ATRX_IMAGE_SRC = "/images/projects/atrx.png" as const;
 
+/** riffl project card (wordmark on dark, full-bleed). */
+export const PROJECT_RIFFL_IMAGE_SRC = "/images/projects/riffl.png" as const;
+
 export const EXPERIENCE_GRID_ITEMS: readonly PortfolioCardItem[] = [
   {
     id: "grewal-guyatt",
@@ -84,6 +87,16 @@ export const EXPERIENCE_GRID_ITEMS: readonly PortfolioCardItem[] = [
 ];
 
 export const PROJECT_GRID_ITEMS: readonly PortfolioCardItem[] = [
+  {
+    id: "riffl",
+    title: "riffl",
+    date: "Nov 2026",
+    subtitle: "Audio & Computer Vision",
+    description:
+      "Browser app that turns everyday objects into a band: tap a bottle for a kick, play melodies with hand gestures, and loop it all into a track using just a webcam and mic.",
+    image: PROJECT_RIFFL_IMAGE_SRC,
+    externalUrl: "https://riffl-phi.vercel.app",
+  },
   {
     id: "atrx",
     title: "atrx.ca",
